@@ -11,3 +11,11 @@ td {
     padding: 15px;
     border-bottom: 1px solid gray;
 }
+footer a {
+    text-decoration: none;
+    color: crimson;
+}
+
+footer a:hover {
+    color: darkblue;
+}
