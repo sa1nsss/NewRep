@@ -8,4 +8,6 @@ th {
 }
 td {
     color: darkred;
+    padding: 15px;
+    border-bottom: 1px solid gray;
 }
