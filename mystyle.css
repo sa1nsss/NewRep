@@ -6,3 +6,6 @@ th {
     background-color: lightgray;
     font-weight: bold;
 }
+td {
+    padding: 15px;
+}
